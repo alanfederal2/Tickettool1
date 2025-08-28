@@ -1,0 +1,98 @@
+{
+  "test": {
+    "name": "Test",
+    "description": "Test",
+    "staffRoleIds": [
+      "1390704249754615809",
+      "1377538415733772398"
+    ],
+    "staffRoleNames": [
+      "STAFF",
+      "Staff"
+    ],
+    "emoji": "🎫",
+    "createdAt": "2025-08-23T13:51:05.965Z",
+    "createdBy": "815874413467009027"
+  },
+  "help & support": {
+    "name": "Help & Support",
+    "description": "Use this category if you have a any query, issues or you want to report a member.",
+    "staffRoleIds": [
+      "1390685195404967987",
+      "1390685131722719324"
+    ],
+    "staffRoleNames": [
+      "Server Moderator",
+      "Executive Moderator"
+    ],
+    "emoji": "🎫",
+    "createdAt": "2025-08-23T13:55:16.530Z",
+    "createdBy": "815874413467009027"
+  },
+  "event registration": {
+    "name": "Event Registration",
+    "description": "Use this category for registering yourself to an event.",
+    "staffRoleIds": [
+      "1390685001804288101",
+      "1390684815862398977"
+    ],
+    "staffRoleNames": [
+      "Administrator",
+      "Head of Administration"
+    ],
+    "emoji": "🎫",
+    "createdAt": "2025-08-23T13:55:51.973Z",
+    "createdBy": "815874413467009027"
+  },
+  "prize claiming": {
+    "name": "Prize Claiming",
+    "description": "Use this category if you have won any giveaway, any event with rewards etc.",
+    "staffRoleIds": [
+      "1390684815862398977",
+      "1390684341021048962",
+      "1390684141934088192"
+    ],
+    "staffRoleNames": [
+      "Head of Administration",
+      "CO-Owner",
+      "Owner"
+    ],
+    "emoji": "🎫",
+    "createdAt": "2025-08-23T13:56:20.006Z",
+    "createdBy": "815874413467009027"
+  },
+  "staff application": {
+    "name": "Staff Application",
+    "description": "Use this category if you want to apply for staff in our server.",
+    "staffRoleIds": [
+      "1390684815862398977",
+      "1390685001804288101",
+      "1390684585947431042"
+    ],
+    "staffRoleNames": [
+      "Head of Administration",
+      "Administrator",
+      "Manager of Development"
+    ],
+    "emoji": "🎫",
+    "createdAt": "2025-08-23T13:57:09.258Z",
+    "createdBy": "815874413467009027"
+  },
+  "staff complaint": {
+    "name": "Staff Complaint",
+    "description": "Use this category if you have any complaint about our staff member.",
+    "staffRoleIds": [
+      "1390684585947431042",
+      "1390684341021048962",
+      "1390684141934088192"
+    ],
+    "staffRoleNames": [
+      "Manager of Development",
+      "CO-Owner",
+      "Owner"
+    ],
+    "emoji": "🎫",
+    "createdAt": "2025-08-23T13:57:37.873Z",
+    "createdBy": "815874413467009027"
+  }
+}
